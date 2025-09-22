@@ -1,4 +1,5 @@
-#!/usr/bin/env python3
+# This script the long format filename and simplifies it
+
 import re
 import os
 from pathlib import Path
